@@ -1,8 +1,6 @@
 <div align="center">
   <img src="./banner.png" width="100%" />
 </div>
-<!-- 🌸 HEADER -->
-<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:10172A,50:7D245B,100:FF69B4&text=Mikhaynu%20Marma&fontColor=FFFFFF&fontSize=48&fontAlignY=45&desc=Computer%20Science%20%26%20Engineering%20Student&descAlignY=65&descSize=16" width="100%"/>
 
